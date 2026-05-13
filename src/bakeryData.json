@@ -1,0 +1,364 @@
+{
+  "kpis": {
+    "total_revenue": 33116.0,
+    "total_orders": 876,
+    "avg_order_value": 37.8,
+    "total_expenses": 32279.47,
+    "net_profit": 836.53,
+    "profit_margin": 2.5
+  },
+  "daily_pnl": [
+    {
+      "date": "2026-04-13",
+      "revenue": 1012.0,
+      "expenses": 3779.64,
+      "profit": -2767.64
+    },
+    {
+      "date": "2026-04-14",
+      "revenue": 418.5,
+      "expenses": 763.09,
+      "profit": -344.59000000000003
+    },
+    {
+      "date": "2026-04-15",
+      "revenue": 1054.0,
+      "expenses": 398.38,
+      "profit": 655.62
+    },
+    {
+      "date": "2026-04-16",
+      "revenue": 918.25,
+      "expenses": 714.94,
+      "profit": 203.30999999999995
+    },
+    {
+      "date": "2026-04-17",
+      "revenue": 906.0,
+      "expenses": 1562.35,
+      "profit": -656.3499999999999
+    },
+    {
+      "date": "2026-04-18",
+      "revenue": 1162.25,
+      "expenses": 568.51,
+      "profit": 593.74
+    },
+    {
+      "date": "2026-04-19",
+      "revenue": 1774.5,
+      "expenses": 521.42,
+      "profit": 1253.08
+    },
+    {
+      "date": "2026-04-20",
+      "revenue": 718.75,
+      "expenses": 1019.4399999999999,
+      "profit": -300.68999999999994
+    },
+    {
+      "date": "2026-04-21",
+      "revenue": 727.25,
+      "expenses": 636.04,
+      "profit": 91.21000000000004
+    },
+    {
+      "date": "2026-04-22",
+      "revenue": 1180.25,
+      "expenses": 1064.22,
+      "profit": 116.02999999999997
+    },
+    {
+      "date": "2026-04-23",
+      "revenue": 1278.25,
+      "expenses": 405.26,
+      "profit": 872.99
+    },
+    {
+      "date": "2026-04-24",
+      "revenue": 1146.0,
+      "expenses": 1619.29,
+      "profit": -473.28999999999996
+    },
+    {
+      "date": "2026-04-25",
+      "revenue": 1727.75,
+      "expenses": 681.76,
+      "profit": 1045.99
+    },
+    {
+      "date": "2026-04-26",
+      "revenue": 1393.75,
+      "expenses": 941.8100000000001,
+      "profit": 451.93999999999994
+    },
+    {
+      "date": "2026-04-27",
+      "revenue": 943.75,
+      "expenses": 918.45,
+      "profit": 25.299999999999955
+    },
+    {
+      "date": "2026-04-28",
+      "revenue": 1069.25,
+      "expenses": 630.61,
+      "profit": 438.64
+    },
+    {
+      "date": "2026-04-29",
+      "revenue": 1101.25,
+      "expenses": 836.29,
+      "profit": 264.96000000000004
+    },
+    {
+      "date": "2026-04-30",
+      "revenue": 740.0,
+      "expenses": 1054.93,
+      "profit": -314.93000000000006
+    },
+    {
+      "date": "2026-05-01",
+      "revenue": 440.0,
+      "expenses": 1731.83,
+      "profit": -1291.83
+    },
+    {
+      "date": "2026-05-02",
+      "revenue": 1724.0,
+      "expenses": 687.88,
+      "profit": 1036.12
+    },
+    {
+      "date": "2026-05-03",
+      "revenue": 1124.5,
+      "expenses": 731.12,
+      "profit": 393.38
+    },
+    {
+      "date": "2026-05-04",
+      "revenue": 607.0,
+      "expenses": 796.75,
+      "profit": -189.75
+    },
+    {
+      "date": "2026-05-05",
+      "revenue": 851.75,
+      "expenses": 486.48,
+      "profit": 365.27
+    },
+    {
+      "date": "2026-05-06",
+      "revenue": 786.0,
+      "expenses": 507.78999999999996,
+      "profit": 278.21000000000004
+    },
+    {
+      "date": "2026-05-07",
+      "revenue": 810.0,
+      "expenses": 771.32,
+      "profit": 38.67999999999995
+    },
+    {
+      "date": "2026-05-08",
+      "revenue": 1000.25,
+      "expenses": 1824.3600000000001,
+      "profit": -824.1100000000001
+    },
+    {
+      "date": "2026-05-09",
+      "revenue": 1641.25,
+      "expenses": 814.89,
+      "profit": 826.36
+    },
+    {
+      "date": "2026-05-10",
+      "revenue": 1385.0,
+      "expenses": 965.45,
+      "profit": 419.54999999999995
+    },
+    {
+      "date": "2026-05-11",
+      "revenue": 468.25,
+      "expenses": 563.19,
+      "profit": -94.94000000000005
+    },
+    {
+      "date": "2026-05-12",
+      "revenue": 1771.75,
+      "expenses": 444.53999999999996,
+      "profit": 1327.21
+    },
+    {
+      "date": "2026-05-13",
+      "revenue": 1234.5,
+      "expenses": 3837.44,
+      "profit": -2602.94
+    }
+  ],
+  "revenue_by_product": [
+    {
+      "product": "Birthday Cake",
+      "revenue": 10725.0
+    },
+    {
+      "product": "Chocolate Cake",
+      "revenue": 6384.0
+    },
+    {
+      "product": "Macaron (6-pack)",
+      "revenue": 4102.0
+    },
+    {
+      "product": "Focaccia",
+      "revenue": 2673.0
+    },
+    {
+      "product": "Sourdough Loaf",
+      "revenue": 2057.0
+    },
+    {
+      "product": "Baguette",
+      "revenue": 1820.0
+    },
+    {
+      "product": "Croissant",
+      "revenue": 1555.5
+    },
+    {
+      "product": "Cheesecake Slice",
+      "revenue": 1392.0
+    },
+    {
+      "product": "Cinnamon Roll",
+      "revenue": 1305.0
+    },
+    {
+      "product": "Blueberry Muffin",
+      "revenue": 1102.5
+    }
+  ],
+  "revenue_by_category": [
+    {
+      "category": "Bread",
+      "revenue": 6550.0
+    },
+    {
+      "category": "Cake",
+      "revenue": 18501.0
+    },
+    {
+      "category": "Pastry",
+      "revenue": 8065.0
+    }
+  ],
+  "expenses_by_subcategory": [
+    {
+      "subcategory": "COGS",
+      "amount": 19794.11
+    },
+    {
+      "subcategory": "Labor",
+      "amount": 4311.55
+    },
+    {
+      "subcategory": "Marketing",
+      "amount": 537.68
+    },
+    {
+      "subcategory": "Overhead",
+      "amount": 7636.13
+    }
+  ],
+  "inventory": [
+    {
+      "product": "Sourdough Loaf",
+      "margin": 62.7,
+      "stock": 51,
+      "reorder": "\u2705 OK"
+    },
+    {
+      "product": "Croissant",
+      "margin": 63.8,
+      "stock": 32,
+      "reorder": "\u2705 OK"
+    },
+    {
+      "product": "Chocolate Cake",
+      "margin": 63.2,
+      "stock": 103,
+      "reorder": "\u2705 OK"
+    },
+    {
+      "product": "Blueberry Muffin",
+      "margin": 60.3,
+      "stock": 33,
+      "reorder": "\u2705 OK"
+    },
+    {
+      "product": "Baguette",
+      "margin": 50.0,
+      "stock": 24,
+      "reorder": "\u2705 OK"
+    },
+    {
+      "product": "Cinnamon Roll",
+      "margin": 68.4,
+      "stock": 113,
+      "reorder": "\u2705 OK"
+    },
+    {
+      "product": "Cheesecake Slice",
+      "margin": 54.2,
+      "stock": 69,
+      "reorder": "\u2705 OK"
+    },
+    {
+      "product": "Focaccia",
+      "margin": 54.6,
+      "stock": 111,
+      "reorder": "\u2705 OK"
+    },
+    {
+      "product": "Macaron (6-pack)",
+      "margin": 55.2,
+      "stock": 72,
+      "reorder": "\u2705 OK"
+    },
+    {
+      "product": "Birthday Cake",
+      "margin": 69.2,
+      "stock": 48,
+      "reorder": "\u2705 OK"
+    }
+  ],
+  "revenue_by_dow": [
+    {
+      "dow": "Fri",
+      "revenue": 3492.25
+    },
+    {
+      "dow": "Mon",
+      "revenue": 3749.75
+    },
+    {
+      "dow": "Sat",
+      "revenue": 6255.25
+    },
+    {
+      "dow": "Sun",
+      "revenue": 5677.75
+    },
+    {
+      "dow": "Thu",
+      "revenue": 3746.5
+    },
+    {
+      "dow": "Tue",
+      "revenue": 4838.5
+    },
+    {
+      "dow": "Wed",
+      "revenue": 5356.0
+    }
+  ]
+}
